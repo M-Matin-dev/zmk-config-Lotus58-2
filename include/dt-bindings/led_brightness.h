@@ -9,7 +9,8 @@
 
 #define LED_BRT_UP 1
 #define LED_BRT_DOWN 2
-#define LED_BRT_SET 3 /* internal: absolute colour in param2, sent to both halves */
+#define LED_BRT_ZERO 3 /* dark, keeping hue and saturation */
 
 #define LED_BRI LED_BRT_UP 0
 #define LED_BRD LED_BRT_DOWN 0
+#define LED_OFF LED_BRT_ZERO 0 /* 0%, hue and saturation kept */

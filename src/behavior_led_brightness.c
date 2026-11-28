@@ -22,6 +22,7 @@
 #include <zmk/rgb_underglow.h>
 
 #include <dt-bindings/led_brightness.h>
+#include <dt-bindings/zmk/rgb.h>
 
 LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 
@@ -42,41 +43,37 @@ static uint8_t next_brightness(uint8_t b, bool up) {
     return b > 0 ? b - 1 : 0;
 }
 
-/* Central only: relative step -> absolute colour, before it goes to both halves. */
+/*
+ * Central only: work out the new brightness, then send it as the same absolute
+ * colour command that &rgb_ug RGB_COLOR_HSB uses. Hue, saturation and brightness
+ * keys already sync across the halves, so brightness now syncs the same way.
+ * The binding is changed to &rgb_ug before it is sent to the right half and
+ * before it runs locally, so the right half never sees led_brightness.
+ */
 static int on_led_brt_convert(struct zmk_behavior_binding *binding,
                               struct zmk_behavior_binding_event event) {
-    if (binding->param1 != LED_BRT_UP && binding->param1 != LED_BRT_DOWN) {
+    if (binding->param1 != LED_BRT_UP && binding->param1 != LED_BRT_DOWN &&
+        binding->param1 != LED_BRT_ZERO) {
         return 0;
     }
 
     struct zmk_led_hsb color = zmk_rgb_underglow_calc_brt(0); /* current colour */
-    color.b = next_brightness(color.b, binding->param1 == LED_BRT_UP);
+    if (binding->param1 == LED_BRT_ZERO) {
+        color.b = 0; /* dark, keeping hue and saturation */
+    } else {
+        color.b = next_brightness(color.b, binding->param1 == LED_BRT_UP);
+    }
 
-    binding->param1 = LED_BRT_SET;
+    binding->behavior_dev = "rgb_ug";
+    binding->param1 = RGB_COLOR_HSB_CMD;
     binding->param2 = HSB_VAL(color.h, color.s, color.b);
     return 0;
 }
 
 static int on_led_brt_pressed(struct zmk_behavior_binding *binding,
                               struct zmk_behavior_binding_event event) {
-    struct zmk_led_hsb color;
-
-    if (binding->param1 == LED_BRT_SET) {
-        color.h = (binding->param2 >> 16) & 0xFFFF;
-        color.s = (binding->param2 >> 8) & 0xFF;
-        color.b = binding->param2 & 0xFF;
-    } else {
-        /* Not converted (should not happen): step from this half's own colour. */
-        color = zmk_rgb_underglow_calc_brt(0);
-        color.b = next_brightness(color.b, binding->param1 == LED_BRT_UP);
-    }
-
-    int err = zmk_rgb_underglow_set_hsb(color);
-    if (err) {
-        LOG_ERR("LED brightness: set_hsb failed (%d)", err);
-        return err;
-    }
-    zmk_rgb_underglow_save_state();
+    /* Normally converted to &rgb_ug before this runs (see on_led_brt_convert). */
+    LOG_WRN("led_brightness: unconverted binding %d", binding->param1);
     return ZMK_BEHAVIOR_OPAQUE;
 }
 

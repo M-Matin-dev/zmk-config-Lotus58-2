@@ -44,6 +44,17 @@ static const uint8_t key_leds[] = DT_INST_PROP(0, key_leds);
  */
 static volatile uint32_t pressed_at[NUM_LEDS];
 
+/* Below 10% of full scale (26/255), squared down so the bottom steps are much dimmer.
+ * At and above 26 nothing changes. */
+#define LOW_END_TOP 26
+
+static uint8_t low_end(uint8_t v) {
+    if (v >= LOW_END_TOP) {
+        return v;
+    }
+    return (uint8_t)((uint32_t)v * v / LOW_END_TOP);
+}
+
 static uint8_t boost_channel(uint8_t value, uint32_t scale) {
     /* scale is 256 for normal brightness, up to 512 for double. */
     uint32_t boosted = ((uint32_t)value * scale) >> 8;
@@ -72,6 +83,12 @@ static int reactive_update_rgb(const struct device *dev, struct led_rgb *pixels,
         pixels[i].r = boost_channel(pixels[i].r, scale);
         pixels[i].g = boost_channel(pixels[i].g, scale);
         pixels[i].b = boost_channel(pixels[i].b, scale);
+    }
+
+    for (size_t i = 0; i < num_pixels; i++) {
+        pixels[i].r = low_end(pixels[i].r);
+        pixels[i].g = low_end(pixels[i].g);
+        pixels[i].b = low_end(pixels[i].b);
     }
 
     return led_strip_update_rgb(real_strip, pixels, num_pixels);
