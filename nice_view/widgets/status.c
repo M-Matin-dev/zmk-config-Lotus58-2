@@ -30,6 +30,10 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 #include <zmk/split/central.h>
 #include <os_mode.h>
 
+#if IS_ENABLED(CONFIG_LOTUS58_DISPLAY_ANIM)
+#include "anim.h"
+#endif
+
 static sys_slist_t widgets = SYS_SLIST_STATIC_INIT(&widgets);
 
 struct output_status_state {
@@ -319,6 +323,9 @@ static void set_layer_status(struct zmk_widget_status *widget, struct layer_stat
     widget->state.layer_label = state.label;
 
     draw_bottom(widget->obj, widget->cbuf3, &widget->state);
+#if IS_ENABLED(CONFIG_LOTUS58_DISPLAY_ANIM)
+    anim_check(); // hide straight away when Adjust turns on
+#endif
 }
 
 static void layer_status_update_cb(struct layer_status_state state) {
@@ -357,6 +364,11 @@ int zmk_widget_status_init(struct zmk_widget_status *widget, lv_obj_t *parent) {
     widget_right_battery_status_init();
     widget_output_status_init();
     widget_layer_status_init();
+
+#if IS_ENABLED(CONFIG_LOTUS58_DISPLAY_ANIM)
+    // Created last so it sits on top of the top and middle panels.
+    anim_init(widget->obj);
+#endif
 
     return 0;
 }
