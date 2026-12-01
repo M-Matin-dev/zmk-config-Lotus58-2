@@ -248,7 +248,10 @@ static struct right_battery_status_state right_battery_status_get_state(const zm
     const struct zmk_peripheral_battery_state_changed *ev =
         as_zmk_peripheral_battery_state_changed(eh);
 
-    if (ev != NULL) {
+    // Slot 0 is the right half. ZMK v0.3 also sends a level-0 event when a
+    // computer's Bluetooth link drops, with a slot number that is not a half;
+    // ignore those and keep showing the right half's stored level.
+    if (ev != NULL && ev->source == 0) {
         return (struct right_battery_status_state){.level = ev->state_of_charge};
     }
 
