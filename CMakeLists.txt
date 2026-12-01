@@ -16,3 +16,8 @@ zephyr_include_directories(include)
 if((NOT CONFIG_ZMK_SPLIT) OR CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
     target_sources(app PRIVATE src/os_mode.c)
 endif()
+
+# Temporary battery test logger, both halves (battery-logger branch).
+if(CONFIG_LOTUS58_BATTERY_LOG)
+    target_sources(app PRIVATE src/battery_log.c)
+endif()

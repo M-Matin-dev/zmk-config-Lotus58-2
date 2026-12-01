@@ -1,0 +1,1007 @@
+# Lotus58 battery log, left half
+# 1000 records, now boot 7 at 616 s, sample every 15 min
+# volt = mean of 16 reads 10 ms apart; extra load now on
+# pct = stock ZMK linear estimate for that mV (3450..4200 mV)
+# log full: 164 records dropped before the last 20
+boot,time_s,event,mv,spread_mv,pct,detail
+2,186,volt,4784,10,100,on_usb+load
+2,227,usb,,,,connected
+2,227,usb,,,,unplugged
+2,231,volt,4166,10,96,on_battery+load
+2,246,volt,4168,5,96,on_battery+load
+2,306,volt,4167,5,96,on_battery+load
+2,366,volt,4166,5,96,on_battery+load
+2,427,volt,4165,10,96,on_battery+load
+2,487,volt,4165,10,96,on_battery+load
+2,547,volt,4165,10,96,on_battery+load
+2,550,link_down,,,,reason 0x08
+2,550,rbatt,,,0,from right half
+2,607,volt,4161,5,95,on_battery+load
+2,664,link_up,,,,
+2,664,rbatt,,,100,from right half
+2,667,volt,4162,5,95,on_battery+load
+2,727,volt,4164,10,96,on_battery+load
+2,788,volt,4162,5,95,on_battery+load
+2,848,volt,4163,5,96,on_battery+load
+2,908,volt,4163,5,96,on_battery+load
+2,968,volt,4164,5,96,on_battery+load
+2,1028,volt,4161,5,95,on_battery+load
+2,1088,volt,4161,5,95,on_battery+load
+2,1149,volt,4161,5,95,on_battery+load
+2,1209,volt,4160,5,95,on_battery+load
+2,1269,volt,4162,5,95,on_battery+load
+2,1329,volt,4162,5,95,on_battery+load
+3,0,boot,,,,
+3,1,link_up,,,,
+3,5,rbatt,,,0,from slot 234 (not a half)
+3,5,rbatt,,,100,from right half
+3,5,volt,4164,10,96,on_battery+load
+3,9,rbatt,,,0,from slot 234 (not a half)
+3,66,volt,4161,5,95,on_battery+load
+3,126,volt,4160,10,95,on_battery+load
+3,177,usb,,,,powered
+3,177,usb,,,,connected
+3,178,usb,,,,powered
+3,178,usb,,,,powered
+3,178,usb,,,,connected
+3,181,volt,4755,10,100,on_usb+load
+3,186,volt,4758,5,100,on_usb+load
+3,246,volt,4763,10,100,on_usb+load
+3,306,volt,4782,5,100,on_usb+load
+3,366,volt,4783,5,100,on_usb+load
+3,427,volt,4782,10,100,on_usb+load
+3,487,volt,4783,15,100,on_usb+load
+3,547,volt,4780,10,100,on_usb+load
+3,607,volt,4783,10,100,on_usb+load
+3,667,volt,4785,10,100,on_usb+load
+3,727,volt,4781,10,100,on_usb+load
+4,0,boot,,,,
+4,0,usb,,,,connected
+4,0,usb,,,,connected
+4,0,usb,,,,powered
+4,0,usb,,,,powered
+4,0,usb,,,,connected
+4,1,host_up,,,,
+4,1,host_up,,,,
+4,2,link_up,,,,
+4,2,host_down,,,,reason 0x08
+4,2,rbatt,,,0,from slot 234 (not a half)
+4,2,host_up,,,,
+4,2,host_down,,,,reason 0x3e
+4,2,rbatt,,,0,from slot 234 (not a half)
+4,3,rbatt,,,100,from right half
+4,3,host_up,,,,
+4,3,host_up,,,,
+4,3,volt,4771,10,100,on_usb+load
+4,5,volt,4773,15,100,on_usb+load
+4,6,usb,,,,connected
+4,6,usb,,,,unplugged
+4,9,volt,4159,5,95,on_battery+load
+4,15,link_down,,,,reason 0x08
+4,15,rbatt,,,0,from right half
+4,27,link_up,,,,
+4,27,link_down,,,,reason 0x3e
+4,27,rbatt,,,0,from right half
+4,27,link_up,,,,
+4,27,rbatt,,,100,from right half
+4,37,usb,,,,powered
+4,37,usb,,,,connected
+4,40,volt,4772,10,100,on_usb+load
+4,906,volt,4803,10,100,on_usb+load
+4,1806,volt,4803,10,100,on_usb+load
+4,2706,volt,4799,15,100,on_usb+load
+4,3606,volt,4802,5,100,on_usb+load
+4,4506,volt,4803,10,100,on_usb+load
+4,5406,volt,4803,10,100,on_usb+load
+4,6307,volt,4801,10,100,on_usb+load
+4,7207,volt,4803,10,100,on_usb+load
+4,7377,usb,,,,unplugged
+4,7380,volt,4164,10,96,on_battery+load
+5,0,boot,,,,
+5,0,usb,,,,connected
+5,0,usb,,,,connected
+5,0,usb,,,,powered
+5,0,usb,,,,powered
+5,0,usb,,,,connected
+5,1,host_up,,,,
+5,1,link_up,,,,
+5,1,usb,,,,connected
+5,1,usb,,,,unplugged
+5,1,rbatt,,,100,from right half
+5,4,host_up,,,,
+5,5,volt,4171,5,97,on_battery+load
+5,6,volt,4172,5,97,on_battery+load
+5,6,usb,,,,powered
+5,6,usb,,,,connected
+5,9,volt,4784,15,100,on_usb+load
+5,906,volt,4813,10,100,on_usb+load
+5,1806,volt,4811,10,100,on_usb+load
+5,2706,volt,4809,15,100,on_usb+load
+5,3606,volt,4810,10,100,on_usb+load
+5,4304,host_down,,,,reason 0x24
+5,4304,rbatt,,,0,from slot 234 (not a half)
+5,4506,volt,4811,5,100,on_usb+load
+5,5407,volt,4808,5,100,on_usb+load
+5,6307,volt,4811,10,100,on_usb+load
+5,7207,volt,4809,10,100,on_usb+load
+5,8107,volt,4807,5,100,on_usb+load
+5,9007,volt,4810,5,100,on_usb+load
+5,9908,volt,4809,5,100,on_usb+load
+5,10808,volt,4808,5,100,on_usb+load
+5,11708,volt,4808,5,100,on_usb+load
+5,12608,volt,4810,10,100,on_usb+load
+5,13508,volt,4808,5,100,on_usb+load
+5,14408,volt,4807,10,100,on_usb+load
+5,15309,volt,4807,15,100,on_usb+load
+5,16209,volt,4809,5,100,on_usb+load
+5,17109,volt,4806,5,100,on_usb+load
+5,18009,volt,4809,5,100,on_usb+load
+5,18909,volt,4808,10,100,on_usb+load
+5,19809,volt,4807,10,100,on_usb+load
+5,20710,volt,4807,5,100,on_usb+load
+5,21610,volt,4808,5,100,on_usb+load
+5,22510,volt,4806,10,100,on_usb+load
+5,23410,volt,4810,10,100,on_usb+load
+5,24310,volt,4807,5,100,on_usb+load
+5,25210,volt,4808,5,100,on_usb+load
+5,26111,volt,4808,5,100,on_usb+load
+5,27011,volt,4808,5,100,on_usb+load
+5,27911,volt,4805,10,100,on_usb+load
+5,28811,volt,4807,5,100,on_usb+load
+5,29711,volt,4805,10,100,on_usb+load
+5,30612,volt,4809,5,100,on_usb+load
+5,31512,volt,4806,10,100,on_usb+load
+5,32412,volt,4809,5,100,on_usb+load
+5,33312,volt,4808,10,100,on_usb+load
+5,34212,volt,4809,5,100,on_usb+load
+5,34497,host_up,,,,
+5,35112,volt,4807,10,100,on_usb+load
+5,35125,usb,,,,unplugged
+5,35128,volt,4171,10,97,on_battery+load
+5,36013,volt,4166,5,96,on_battery+load
+5,36913,volt,4162,5,95,on_battery+load
+5,37813,volt,4158,5,95,on_battery+load
+5,38713,volt,4153,15,94,on_battery+load
+5,39613,volt,4152,5,94,on_battery+load
+5,40513,volt,4147,5,93,on_battery+load
+5,41414,volt,4142,5,93,on_battery+load
+5,41855,rbatt,,,99,from right half
+5,42127,rbatt,,,100,from right half
+5,42314,volt,4137,5,92,on_battery+load
+5,42354,rbatt,,,99,from right half
+5,42955,rbatt,,,100,from right half
+5,43050,rbatt,,,99,from right half
+5,43214,volt,4135,10,92,on_battery+load
+5,44114,volt,4131,10,91,on_battery+load
+5,45014,volt,4127,10,91,on_battery+load
+5,45914,volt,4122,5,90,on_battery+load
+5,46815,volt,4120,10,90,on_battery+load
+5,47715,volt,4116,5,89,on_battery+load
+5,48615,volt,4114,5,89,on_battery+load
+5,48803,rbatt,,,97,from right half
+5,48907,rbatt,,,96,from right half
+5,48985,rbatt,,,97,from right half
+5,49205,rbatt,,,96,from right half
+5,49515,volt,4109,10,88,on_battery+load
+5,49653,rbatt,,,97,from right half
+5,50067,rbatt,,,96,from right half
+5,50183,rbatt,,,95,from right half
+5,50262,rbatt,,,96,from right half
+5,50322,rbatt,,,95,from right half
+5,50382,rbatt,,,96,from right half
+5,50415,volt,4109,5,88,on_battery+load
+5,50518,rbatt,,,95,from right half
+5,50585,rbatt,,,96,from right half
+5,50645,rbatt,,,95,from right half
+5,51233,rbatt,,,96,from right half
+5,51293,rbatt,,,95,from right half
+5,51316,volt,4103,5,88,on_battery+load
+5,52216,volt,4100,5,87,on_battery+load
+5,53116,volt,4100,5,87,on_battery+load
+5,53714,rbatt,,,94,from right half
+5,53876,host_down,,,,reason 0x24
+5,53876,rbatt,,,0,from slot 234 (not a half)
+5,53878,host_up,,,,
+5,53883,rbatt,,,95,from right half
+5,54016,volt,4095,10,87,on_battery+load
+5,54461,rbatt,,,94,from right half
+5,54537,rbatt,,,95,from right half
+5,54722,rbatt,,,94,from right half
+5,54916,volt,4090,10,86,on_battery+load
+5,55009,rbatt,,,95,from right half
+5,55136,rbatt,,,94,from right half
+5,55196,rbatt,,,93,from right half
+5,55753,rbatt,,,94,from right half
+5,55816,volt,4091,10,86,on_battery+load
+5,56233,rbatt,,,93,from right half
+5,56717,volt,4085,5,85,on_battery+load
+5,57235,rbatt,,,94,from right half
+5,57295,rbatt,,,93,from right half
+5,57617,volt,4081,10,85,on_battery+load
+5,58509,rbatt,,,92,from right half
+5,58517,volt,4080,5,85,on_battery+load
+5,58569,rbatt,,,93,from right half
+5,59334,rbatt,,,92,from right half
+5,59417,volt,4077,5,84,on_battery+load
+5,59613,rbatt,,,93,from right half
+5,59735,rbatt,,,92,from right half
+5,60317,volt,4075,10,84,on_battery+load
+5,61217,rbatt,,,91,from right half
+5,61217,volt,4072,5,83,on_battery+load
+5,61251,rbatt,,,92,from right half
+5,61311,rbatt,,,91,from right half
+5,61431,rbatt,,,92,from right half
+5,61551,rbatt,,,91,from right half
+5,61611,rbatt,,,92,from right half
+5,61737,rbatt,,,91,from right half
+5,61904,rbatt,,,92,from right half
+5,62024,rbatt,,,91,from right half
+5,62118,volt,4070,10,83,on_battery+load
+5,62144,rbatt,,,92,from right half
+5,62180,rbatt,,,91,from right half
+5,63018,volt,4067,10,83,on_battery+load
+5,63918,volt,4064,10,82,on_battery+load
+5,64814,rbatt,,,90,from right half
+5,64818,volt,4060,0,82,on_battery+load
+5,65718,volt,4060,10,82,on_battery+load
+5,66619,volt,4056,5,81,on_battery+load
+5,67519,volt,4057,5,81,on_battery+load
+5,68419,volt,4055,10,81,on_battery+load
+5,69319,volt,4053,5,81,on_battery+load
+5,70219,volt,4049,5,80,on_battery+load
+5,70615,rbatt,,,89,from right half
+5,71119,volt,4048,5,80,on_battery+load
+5,71208,rbatt,,,88,from right half
+5,71255,rbatt,,,89,from right half
+5,71440,rbatt,,,88,from right half
+5,71500,rbatt,,,89,from right half
+5,71722,rbatt,,,88,from right half
+5,72020,volt,4047,5,80,on_battery+load
+5,72594,rbatt,,,89,from right half
+5,72920,volt,4046,10,80,on_battery+load
+5,72958,rbatt,,,88,from right half
+5,73018,rbatt,,,87,from right half
+5,73820,volt,4045,10,80,on_battery+load
+5,74720,volt,4042,5,79,on_battery+load
+5,75620,volt,4041,10,79,on_battery+load
+5,76520,volt,4040,5,79,on_battery+load
+5,77421,volt,4039,5,79,on_battery+load
+5,77848,rbatt,,,86,from right half
+5,78321,volt,4037,5,79,on_battery+load
+5,79068,rbatt,,,87,from right half
+5,79119,rbatt,,,86,from right half
+5,79221,volt,4038,5,79,on_battery+load
+5,80121,volt,4033,5,78,on_battery+load
+5,80271,rbatt,,,85,from right half
+5,80303,rbatt,,,86,from right half
+5,80439,rbatt,,,85,from right half
+5,80502,rbatt,,,86,from right half
+5,80604,rbatt,,,85,from right half
+5,81021,volt,4034,10,78,on_battery+load
+5,81726,rbatt,,,86,from right half
+5,81786,rbatt,,,85,from right half
+5,81922,volt,4031,5,78,on_battery+load
+5,82822,volt,4030,10,78,on_battery+load
+5,83722,volt,4030,10,78,on_battery+load
+5,84622,volt,4028,5,78,on_battery+load
+5,85522,volt,4028,5,78,on_battery+load
+5,86422,volt,4025,10,77,on_battery+load
+5,87323,volt,4026,5,77,on_battery+load
+5,87704,host_down,,,,reason 0x24
+5,87704,rbatt,,,0,from slot 234 (not a half)
+5,87706,host_up,,,,
+5,87708,host_up,,,,
+5,88223,volt,4025,0,77,on_battery+load
+5,89123,volt,4025,5,77,on_battery+load
+5,90023,volt,4025,10,77,on_battery+load
+5,90923,volt,4025,10,77,on_battery+load
+5,91824,volt,4023,5,77,on_battery+load
+5,91876,host_down,,,,reason 0x24
+5,91876,rbatt,,,0,from slot 234 (not a half)
+5,91879,host_up,,,,
+5,92724,volt,4023,10,77,on_battery+load
+5,93624,volt,4025,10,77,on_battery+load
+5,94524,volt,4024,5,77,on_battery+load
+5,95424,volt,4023,5,77,on_battery+load
+5,96324,volt,4024,5,77,on_battery+load
+5,97225,volt,4023,5,77,on_battery+load
+5,98125,volt,4025,5,77,on_battery+load
+5,99025,volt,4023,5,77,on_battery+load
+5,99925,volt,4023,5,77,on_battery+load
+5,100825,volt,4023,5,77,on_battery+load
+5,101726,volt,4023,5,77,on_battery+load
+5,102626,volt,4024,10,77,on_battery+load
+5,103526,volt,4023,10,77,on_battery+load
+5,104426,volt,4022,5,77,on_battery+load
+5,105326,volt,4019,5,76,on_battery+load
+5,106226,volt,4022,5,77,on_battery+load
+5,107127,volt,4019,10,76,on_battery+load
+5,108027,volt,4019,10,76,on_battery+load
+5,108927,volt,4019,10,76,on_battery+load
+5,109827,volt,4020,5,77,on_battery+load
+5,110727,volt,4020,20,77,on_battery+load
+5,111627,volt,4020,10,77,on_battery+load
+5,112528,volt,4018,10,76,on_battery+load
+5,113428,volt,4019,5,76,on_battery+load
+5,114328,volt,4016,5,76,on_battery+load
+5,115228,volt,4016,5,76,on_battery+load
+5,116128,volt,4015,5,76,on_battery+load
+5,116919,host_down,,,,reason 0x24
+5,116919,rbatt,,,0,from slot 234 (not a half)
+5,116921,host_up,,,,
+5,117029,volt,4015,5,76,on_battery+load
+5,117823,rbatt,,,81,from right half
+5,117929,volt,4017,5,76,on_battery+load
+5,117950,rbatt,,,80,from right half
+5,118010,rbatt,,,81,from right half
+5,118829,volt,4017,5,76,on_battery+load
+5,119729,volt,4016,10,76,on_battery+load
+5,120629,volt,4015,10,76,on_battery+load
+5,120880,rbatt,,,80,from right half
+5,120919,rbatt,,,81,from right half
+5,121159,rbatt,,,80,from right half
+5,121219,rbatt,,,81,from right half
+5,121399,rbatt,,,80,from right half
+5,121529,volt,4015,10,76,on_battery+load
+5,121629,rbatt,,,81,from right half
+5,122430,volt,4015,10,76,on_battery+load
+5,122545,rbatt,,,80,from right half
+5,122711,rbatt,,,81,from right half
+5,123323,rbatt,,,80,from right half
+5,123330,volt,4014,10,76,on_battery+load
+5,123419,rbatt,,,81,from right half
+5,124230,volt,4013,5,76,on_battery+load
+5,124442,rbatt,,,80,from right half
+5,124462,rbatt,,,81,from right half
+5,125130,volt,4013,5,76,on_battery+load
+5,126030,volt,4014,10,76,on_battery+load
+5,126930,volt,4013,5,76,on_battery+load
+5,127831,volt,4012,5,75,on_battery+load
+5,128025,rbatt,,,80,from right half
+5,128386,rbatt,,,81,from right half
+5,128501,rbatt,,,80,from right half
+5,128561,rbatt,,,81,from right half
+5,128731,volt,4012,5,75,on_battery+load
+5,128794,rbatt,,,80,from right half
+5,128927,rbatt,,,81,from right half
+5,129047,rbatt,,,80,from right half
+5,129107,rbatt,,,81,from right half
+5,129368,rbatt,,,80,from right half
+5,129408,rbatt,,,81,from right half
+5,129468,rbatt,,,80,from right half
+5,129487,rbatt,,,81,from right half
+5,129553,rbatt,,,80,from right half
+5,129613,rbatt,,,81,from right half
+5,129631,volt,4010,10,75,on_battery+load
+5,129900,rbatt,,,80,from right half
+5,130047,rbatt,,,81,from right half
+5,130107,rbatt,,,80,from right half
+5,130154,rbatt,,,81,from right half
+5,130227,rbatt,,,80,from right half
+5,130496,rbatt,,,81,from right half
+5,130531,volt,4012,5,75,on_battery+load
+5,131431,volt,4009,5,75,on_battery+load
+5,132139,rbatt,,,80,from right half
+5,132167,rbatt,,,81,from right half
+5,132227,rbatt,,,80,from right half
+5,132292,rbatt,,,81,from right half
+5,132332,volt,4008,5,75,on_battery+load
+5,132361,rbatt,,,80,from right half
+5,132476,rbatt,,,81,from right half
+5,132580,rbatt,,,80,from right half
+5,132700,rbatt,,,81,from right half
+5,132760,rbatt,,,80,from right half
+5,132847,rbatt,,,81,from right half
+5,132965,rbatt,,,80,from right half
+5,133025,rbatt,,,81,from right half
+5,133111,rbatt,,,80,from right half
+5,133232,volt,4007,5,75,on_battery+load
+5,133484,rbatt,,,81,from right half
+5,133699,rbatt,,,80,from right half
+5,133761,rbatt,,,81,from right half
+5,133821,rbatt,,,80,from right half
+5,134132,volt,4008,5,75,on_battery+load
+5,134312,rbatt,,,81,from right half
+5,135032,volt,4005,10,75,on_battery+load
+5,135932,volt,4004,5,74,on_battery+load
+5,136234,rbatt,,,80,from right half
+5,136308,rbatt,,,81,from right half
+5,136368,rbatt,,,80,from right half
+5,136823,rbatt,,,81,from right half
+5,136832,volt,4005,10,75,on_battery+load
+5,137079,rbatt,,,80,from right half
+5,137219,rbatt,,,81,from right half
+5,137733,volt,4004,5,74,on_battery+load
+5,137740,rbatt,,,80,from right half
+5,138366,rbatt,,,81,from right half
+5,138633,volt,4002,5,74,on_battery+load
+5,138715,rbatt,,,80,from right half
+5,138830,rbatt,,,79,from right half
+5,138890,rbatt,,,81,from right half
+5,139015,rbatt,,,80,from right half
+5,139473,rbatt,,,81,from right half
+5,139533,rbatt,,,80,from right half
+5,139533,volt,4000,5,74,on_battery+load
+5,139775,rbatt,,,81,from right half
+5,139815,rbatt,,,80,from right half
+5,139886,rbatt,,,81,from right half
+5,139946,rbatt,,,80,from right half
+5,140006,rbatt,,,81,from right half
+5,140066,rbatt,,,80,from right half
+5,140235,rbatt,,,81,from right half
+5,140341,rbatt,,,80,from right half
+5,140433,volt,3997,5,73,on_battery+load
+5,140814,rbatt,,,81,from right half
+5,140851,rbatt,,,80,from right half
+5,140884,rbatt,,,81,from right half
+5,141285,rbatt,,,80,from right half
+5,141333,volt,3998,5,74,on_battery+load
+5,141447,rbatt,,,81,from right half
+5,141567,rbatt,,,80,from right half
+5,141814,rbatt,,,81,from right half
+5,141917,rbatt,,,80,from right half
+5,142234,volt,3996,5,73,on_battery+load
+5,143134,volt,3995,10,73,on_battery+load
+5,144034,volt,3994,5,73,on_battery+load
+5,144721,rbatt,,,79,from right half
+5,144934,volt,3992,10,73,on_battery+load
+5,144965,rbatt,,,80,from right half
+5,145027,rbatt,,,81,from right half
+5,145224,rbatt,,,80,from right half
+5,145809,rbatt,,,81,from right half
+5,145834,volt,3989,5,72,on_battery+load
+5,145907,rbatt,,,80,from right half
+5,146334,rbatt,,,79,from right half
+5,146394,rbatt,,,80,from right half
+5,146634,rbatt,,,81,from right half
+5,146735,volt,3988,5,72,on_battery+load
+5,146746,rbatt,,,80,from right half
+5,147045,rbatt,,,79,from right half
+5,147165,rbatt,,,80,from right half
+5,147544,rbatt,,,79,from right half
+5,147604,rbatt,,,80,from right half
+5,147635,volt,3986,10,72,on_battery+load
+5,147651,rbatt,,,79,from right half
+5,147711,rbatt,,,80,from right half
+5,147724,rbatt,,,79,from right half
+5,148145,rbatt,,,81,from right half
+5,148302,rbatt,,,80,from right half
+5,148362,rbatt,,,81,from right half
+5,148423,rbatt,,,80,from right half
+5,148535,volt,3983,10,72,on_battery+load
+5,148657,rbatt,,,79,from right half
+5,148717,rbatt,,,81,from right half
+5,148822,rbatt,,,80,from right half
+5,149319,rbatt,,,81,from right half
+5,149379,rbatt,,,80,from right half
+5,149435,volt,3979,5,71,on_battery+load
+5,150335,volt,3977,5,71,on_battery+load
+5,151236,volt,3976,5,71,on_battery+load
+5,152136,volt,3975,10,71,on_battery+load
+5,153036,volt,3975,0,71,on_battery+load
+5,153936,volt,3971,5,70,on_battery+load
+5,154836,volt,3970,10,70,on_battery+load
+5,155736,volt,3966,5,69,on_battery+load
+5,156637,volt,3964,5,69,on_battery+load
+5,157537,volt,3961,5,69,on_battery+load
+5,158437,volt,3960,10,69,on_battery+load
+5,159337,volt,3958,5,68,on_battery+load
+5,160237,volt,3955,0,68,on_battery+load
+5,161138,volt,3954,5,68,on_battery+load
+5,162038,volt,3951,5,67,on_battery+load
+5,162938,volt,3951,5,67,on_battery+load
+5,163838,volt,3945,10,67,on_battery+load
+5,164738,volt,3946,10,67,on_battery+load
+5,165638,volt,3943,5,66,on_battery+load
+5,166539,volt,3942,5,66,on_battery+load
+5,167439,volt,3939,5,66,on_battery+load
+5,168339,volt,3938,5,66,on_battery+load
+5,169239,volt,3933,5,65,on_battery+load
+5,169532,rbatt,,,79,from right half
+5,170139,volt,3934,10,65,on_battery+load
+5,171040,volt,3930,5,65,on_battery+load
+5,171543,host_down,,,,reason 0x24
+5,171543,rbatt,,,0,from slot 234 (not a half)
+5,171940,volt,3930,10,65,on_battery+load
+5,172840,volt,3925,10,64,on_battery+load
+5,173740,volt,3926,15,64,on_battery+load
+5,174640,volt,3921,5,63,on_battery+load
+5,175541,volt,3921,5,63,on_battery+load
+5,176441,volt,3917,5,63,on_battery+load
+5,177341,volt,3916,5,63,on_battery+load
+5,178241,volt,3916,5,63,on_battery+load
+5,179141,volt,3914,10,62,on_battery+load
+5,179768,rbatt,,,78,from right half
+5,179828,rbatt,,,77,from right half
+5,180041,volt,3914,5,62,on_battery+load
+5,180942,volt,3911,10,62,on_battery+load
+5,181842,volt,3908,5,62,on_battery+load
+5,182742,volt,3908,5,62,on_battery+load
+5,183642,volt,3906,10,61,on_battery+load
+5,184542,volt,3904,10,61,on_battery+load
+5,185443,volt,3904,5,61,on_battery+load
+5,186343,volt,3902,10,61,on_battery+load
+5,187243,volt,3904,5,61,on_battery+load
+5,188143,volt,3901,10,61,on_battery+load
+5,189043,volt,3900,10,61,on_battery+load
+5,189943,volt,3899,10,60,on_battery+load
+5,190844,volt,3900,5,61,on_battery+load
+5,191744,volt,3898,10,60,on_battery+load
+5,192644,volt,3898,5,60,on_battery+load
+5,193544,volt,3898,10,60,on_battery+load
+5,194444,volt,3898,5,60,on_battery+load
+5,195345,volt,3896,5,60,on_battery+load
+5,196245,volt,3895,10,60,on_battery+load
+5,197145,volt,3895,10,60,on_battery+load
+5,198045,volt,3893,10,60,on_battery+load
+5,198945,volt,3892,10,59,on_battery+load
+5,199846,volt,3889,10,59,on_battery+load
+5,200746,volt,3890,10,59,on_battery+load
+5,201646,volt,3889,10,59,on_battery+load
+5,202546,volt,3890,5,59,on_battery+load
+5,203446,volt,3889,10,59,on_battery+load
+5,204346,volt,3887,5,59,on_battery+load
+5,205247,volt,3886,5,59,on_battery+load
+5,206147,volt,3885,10,59,on_battery+load
+5,206308,rbatt,,,71,from right half
+5,206660,host_up,,,,
+5,207047,volt,3882,5,58,on_battery+load
+5,207555,rbatt,,,70,from right half
+5,207637,rbatt,,,71,from right half
+5,207947,volt,3883,5,58,on_battery+load
+5,207959,rbatt,,,70,from right half
+5,208079,rbatt,,,71,from right half
+5,208313,rbatt,,,70,from right half
+5,208847,volt,3880,5,58,on_battery+load
+5,209614,rbatt,,,69,from right half
+5,209674,rbatt,,,70,from right half
+5,209734,rbatt,,,69,from right half
+5,209748,volt,3880,5,58,on_battery+load
+5,209816,rbatt,,,70,from right half
+5,210005,rbatt,,,69,from right half
+5,210114,rbatt,,,70,from right half
+5,210174,rbatt,,,69,from right half
+5,210216,rbatt,,,70,from right half
+5,210480,rbatt,,,69,from right half
+5,210557,rbatt,,,70,from right half
+5,210648,volt,3876,5,57,on_battery+load
+5,210669,rbatt,,,69,from right half
+5,210849,rbatt,,,70,from right half
+5,211046,rbatt,,,69,from right half
+5,211312,rbatt,,,70,from right half
+5,211353,rbatt,,,69,from right half
+5,211548,volt,3879,10,58,on_battery+load
+5,212370,rbatt,,,70,from right half
+5,212430,rbatt,,,69,from right half
+5,212448,volt,3875,10,57,on_battery+load
+5,213348,volt,3873,5,57,on_battery+load
+5,214249,volt,3875,10,57,on_battery+load
+5,215149,volt,3870,10,57,on_battery+load
+5,216049,volt,3870,5,57,on_battery+load
+5,216737,rbatt,,,68,from right half
+5,216949,volt,3867,5,56,on_battery+load
+5,217003,rbatt,,,69,from right half
+5,217063,rbatt,,,68,from right half
+5,217129,rbatt,,,69,from right half
+5,217189,rbatt,,,68,from right half
+5,217382,rbatt,,,69,from right half
+5,217849,volt,3867,10,56,on_battery+load
+5,217869,rbatt,,,68,from right half
+5,218261,rbatt,,,69,from right half
+5,218750,volt,3862,5,55,on_battery+load
+5,219650,volt,3861,10,55,on_battery+load
+5,220550,volt,3858,10,55,on_battery+load
+5,221450,volt,3856,5,55,on_battery+load
+5,221494,rbatt,,,67,from right half
+5,222350,volt,3855,10,55,on_battery+load
+5,223067,rbatt,,,66,from right half
+5,223182,rbatt,,,67,from right half
+5,223227,rbatt,,,66,from right half
+5,223250,volt,3853,5,54,on_battery+load
+5,223287,rbatt,,,67,from right half
+5,223439,rbatt,,,66,from right half
+5,223499,rbatt,,,67,from right half
+5,223562,rbatt,,,66,from right half
+5,223649,rbatt,,,67,from right half
+5,223880,rbatt,,,66,from right half
+5,223940,rbatt,,,67,from right half
+5,224151,volt,3851,10,54,on_battery+load
+5,224317,rbatt,,,66,from right half
+5,224510,rbatt,,,67,from right half
+5,224570,rbatt,,,66,from right half
+5,224963,rbatt,,,67,from right half
+5,225033,rbatt,,,66,from right half
+5,225051,volt,3850,10,54,on_battery+load
+5,225153,rbatt,,,67,from right half
+5,225618,rbatt,,,66,from right half
+5,225951,volt,3850,10,54,on_battery+load
+5,226100,rbatt,,,67,from right half
+5,226203,rbatt,,,66,from right half
+5,226263,rbatt,,,67,from right half
+5,226277,rbatt,,,66,from right half
+5,226851,volt,3848,5,54,on_battery+load
+5,227751,volt,3846,5,53,on_battery+load
+5,228652,volt,3844,5,53,on_battery+load
+5,229552,volt,3842,10,53,on_battery+load
+5,229906,rbatt,,,65,from right half
+5,230272,rbatt,,,66,from right half
+5,230370,rbatt,,,65,from right half
+5,230452,volt,3842,5,53,on_battery+load
+5,230511,rbatt,,,66,from right half
+5,230571,rbatt,,,65,from right half
+5,231352,volt,3841,5,53,on_battery+load
+5,232252,volt,3838,10,52,on_battery+load
+5,233153,volt,3837,5,52,on_battery+load
+5,234053,volt,3836,5,52,on_battery+load
+5,234953,volt,3835,5,52,on_battery+load
+5,235853,volt,3834,5,52,on_battery+load
+5,236753,volt,3831,5,51,on_battery+load
+5,236923,rbatt,,,64,from right half
+5,237032,rbatt,,,65,from right half
+5,237183,host_down,,,,reason 0x24
+5,237183,rbatt,,,0,from slot 234 (not a half)
+5,237186,host_up,,,,
+5,237262,rbatt,,,64,from right half
+5,237350,rbatt,,,65,from right half
+5,237410,rbatt,,,64,from right half
+5,237470,rbatt,,,65,from right half
+5,237623,rbatt,,,64,from right half
+5,237653,volt,3830,0,51,on_battery+load
+5,237670,rbatt,,,65,from right half
+5,237790,rbatt,,,64,from right half
+5,237850,rbatt,,,65,from right half
+5,238238,rbatt,,,64,from right half
+5,238432,rbatt,,,65,from right half
+5,238554,volt,3830,5,51,on_battery+load
+5,239036,rbatt,,,64,from right half
+5,239393,rbatt,,,65,from right half
+5,239454,volt,3829,5,51,on_battery+load
+5,239935,rbatt,,,64,from right half
+5,240091,rbatt,,,65,from right half
+5,240250,rbatt,,,64,from right half
+5,240354,volt,3829,5,51,on_battery+load
+5,240432,rbatt,,,65,from right half
+5,240492,rbatt,,,64,from right half
+5,240738,rbatt,,,63,from right half
+5,240798,rbatt,,,65,from right half
+5,241072,rbatt,,,64,from right half
+5,241252,rbatt,,,65,from right half
+5,241254,volt,3828,5,51,on_battery+load
+5,242154,volt,3824,10,50,on_battery+load
+5,243055,volt,3824,5,50,on_battery+load
+5,243955,volt,3823,5,50,on_battery+load
+5,244855,volt,3820,10,50,on_battery+load
+5,245755,volt,3822,10,50,on_battery+load
+5,246655,volt,3817,5,49,on_battery+load
+5,246854,host_down,,,,reason 0x24
+5,246854,rbatt,,,0,from slot 234 (not a half)
+5,246857,host_up,,,,
+5,247556,volt,3816,10,49,on_battery+load
+5,248456,volt,3816,10,49,on_battery+load
+5,249356,volt,3818,5,50,on_battery+load
+5,250256,volt,3816,10,49,on_battery+load
+5,251156,volt,3814,5,49,on_battery+load
+5,252057,volt,3812,5,49,on_battery+load
+5,252957,volt,3811,5,49,on_battery+load
+5,253015,rbatt,,,63,from right half
+5,253075,rbatt,,,64,from right half
+5,253135,rbatt,,,63,from right half
+5,253340,rbatt,,,64,from right half
+5,253400,rbatt,,,63,from right half
+5,253857,volt,3809,5,48,on_battery+load
+5,254757,volt,3810,0,49,on_battery+load
+5,255657,volt,3810,0,49,on_battery+load
+5,256558,volt,3808,5,48,on_battery+load
+5,257458,volt,3806,5,48,on_battery+load
+5,258358,volt,3803,5,48,on_battery+load
+5,258693,rbatt,,,62,from right half
+5,258753,rbatt,,,63,from right half
+5,259258,volt,3802,10,47,on_battery+load
+5,260158,volt,3800,10,47,on_battery+load
+5,260857,rbatt,,,62,from right half
+5,260979,rbatt,,,63,from right half
+5,261059,volt,3799,5,47,on_battery+load
+5,261538,rbatt,,,62,from right half
+5,261751,rbatt,,,63,from right half
+5,261959,volt,3797,10,47,on_battery+load
+5,262230,rbatt,,,62,from right half
+5,262286,rbatt,,,63,from right half
+5,262504,rbatt,,,62,from right half
+5,262764,rbatt,,,63,from right half
+5,262859,volt,3795,5,47,on_battery+load
+5,262910,rbatt,,,62,from right half
+5,262994,rbatt,,,63,from right half
+5,263054,rbatt,,,62,from right half
+5,263115,rbatt,,,63,from right half
+5,263235,rbatt,,,62,from right half
+5,263277,rbatt,,,63,from right half
+5,263422,rbatt,,,61,from right half
+5,263482,rbatt,,,62,from right half
+5,263522,rbatt,,,63,from right half
+5,263582,rbatt,,,62,from right half
+5,263759,volt,3794,5,46,on_battery+load
+5,263943,rbatt,,,63,from right half
+5,264269,rbatt,,,62,from right half
+5,264543,rbatt,,,63,from right half
+5,264659,volt,3794,10,46,on_battery+load
+5,264664,rbatt,,,62,from right half
+5,264724,rbatt,,,63,from right half
+5,264784,rbatt,,,62,from right half
+5,265175,rbatt,,,61,from right half
+5,265254,rbatt,,,63,from right half
+5,265314,rbatt,,,62,from right half
+5,265560,volt,3792,5,46,on_battery+load
+5,265829,rbatt,,,61,from right half
+5,266295,rbatt,,,62,from right half
+5,266460,volt,3791,5,46,on_battery+load
+5,266544,rbatt,,,61,from right half
+5,266727,rbatt,,,62,from right half
+5,266810,rbatt,,,61,from right half
+5,267125,host_down,,,,reason 0x24
+5,267125,rbatt,,,0,from slot 234 (not a half)
+5,267128,host_up,,,,
+5,267353,rbatt,,,62,from right half
+5,267360,volt,3788,5,46,on_battery+load
+5,267450,rbatt,,,61,from right half
+5,267963,rbatt,,,62,from right half
+5,268023,rbatt,,,61,from right half
+5,268260,volt,3787,5,45,on_battery+load
+5,269139,host_down,,,,reason 0x13
+5,269139,rbatt,,,0,from slot 234 (not a half)
+5,269160,volt,3786,5,45,on_battery+load
+5,269210,host_up,,,,
+5,269214,host_down,,,,reason 0x08
+5,269214,rbatt,,,0,from slot 234 (not a half)
+5,269214,host_up,,,,
+5,270061,volt,3785,5,45,on_battery+load
+5,270961,volt,3785,10,45,on_battery+load
+5,271861,volt,3783,5,45,on_battery+load
+5,272469,rbatt,,,60,from right half
+5,272553,rbatt,,,61,from right half
+5,272759,rbatt,,,60,from right half
+5,272761,volt,3783,5,45,on_battery+load
+5,273101,rbatt,,,61,from right half
+5,273255,rbatt,,,60,from right half
+5,273332,rbatt,,,59,from right half
+5,273661,volt,3781,10,45,on_battery+load
+5,274562,volt,3777,5,44,on_battery+load
+5,275462,volt,3775,10,44,on_battery+load
+5,276362,volt,3774,10,44,on_battery+load
+5,277262,volt,3770,5,43,on_battery+load
+5,278162,volt,3770,5,43,on_battery+load
+5,279063,volt,3768,5,43,on_battery+load
+5,279963,volt,3767,5,43,on_battery+load
+5,280863,volt,3765,10,43,on_battery+load
+5,281763,volt,3763,10,42,on_battery+load
+5,282663,volt,3763,5,42,on_battery+load
+5,283564,volt,3760,10,42,on_battery+load
+5,284464,volt,3757,10,41,on_battery+load
+5,285364,volt,3756,5,41,on_battery+load
+5,286264,volt,3755,10,41,on_battery+load
+5,287164,volt,3748,5,40,on_battery+load
+5,288065,volt,3748,5,40,on_battery+load
+5,288965,volt,3744,5,40,on_battery+load
+5,289865,volt,3741,10,39,on_battery+load
+5,290765,volt,3739,10,39,on_battery+load
+5,291665,volt,3738,5,39,on_battery+load
+5,292566,volt,3736,5,39,on_battery+load
+5,293466,volt,3735,10,39,on_battery+load
+5,294366,volt,3733,5,38,on_battery+load
+5,295266,volt,3731,10,38,on_battery+load
+5,296166,volt,3727,5,37,on_battery+load
+5,296707,host_down,,,,reason 0x24
+5,296707,rbatt,,,0,from slot 234 (not a half)
+5,297067,volt,3726,5,37,on_battery+load
+5,297967,volt,3725,5,37,on_battery+load
+5,298867,volt,3721,5,37,on_battery+load
+5,299767,volt,3720,10,37,on_battery+load
+5,300667,volt,3717,5,36,on_battery+load
+5,301568,volt,3714,5,36,on_battery+load
+5,302468,volt,3713,5,36,on_battery+load
+5,303368,volt,3714,5,36,on_battery+load
+5,304268,volt,3709,10,35,on_battery+load
+5,305168,volt,3707,5,35,on_battery+load
+5,306068,volt,3705,10,35,on_battery+load
+5,306969,volt,3703,5,34,on_battery+load
+5,307869,volt,3701,5,34,on_battery+load
+5,308769,volt,3699,5,34,on_battery+load
+5,309669,volt,3696,10,33,on_battery+load
+5,310569,volt,3697,5,33,on_battery+load
+5,311470,volt,3693,5,33,on_battery+load
+5,312370,volt,3691,10,33,on_battery+load
+5,313270,volt,3691,5,33,on_battery+load
+5,314170,volt,3686,5,32,on_battery+load
+5,315070,volt,3685,5,32,on_battery+load
+5,315971,volt,3682,5,31,on_battery+load
+5,316871,volt,3683,5,32,on_battery+load
+5,317771,volt,3681,10,31,on_battery+load
+5,318671,volt,3680,10,31,on_battery+load
+5,319571,volt,3677,5,31,on_battery+load
+5,320471,volt,3676,5,31,on_battery+load
+5,321372,volt,3675,10,31,on_battery+load
+5,322272,volt,3674,10,30,on_battery+load
+5,322973,rbatt,,,52,from right half
+5,323013,rbatt,,,53,from right half
+5,323073,rbatt,,,52,from right half
+5,323133,rbatt,,,53,from right half
+5,323172,volt,3672,5,30,on_battery+load
+5,323255,rbatt,,,52,from right half
+5,323696,rbatt,,,53,from right half
+5,323712,rbatt,,,52,from right half
+5,323713,host_up,,,,
+5,324072,volt,3671,10,30,on_battery+load
+5,324478,rbatt,,,53,from right half
+5,324559,rbatt,,,52,from right half
+5,324715,rbatt,,,53,from right half
+5,324775,rbatt,,,52,from right half
+5,324933,rbatt,,,53,from right half
+5,324972,rbatt,,,51,from right half
+5,324972,volt,3666,15,29,on_battery+load
+5,325214,rbatt,,,52,from right half
+5,325343,rbatt,,,51,from right half
+5,325403,rbatt,,,52,from right half
+5,325583,rbatt,,,51,from right half
+5,325676,rbatt,,,52,from right half
+5,325873,volt,3666,5,29,on_battery+load
+5,325972,rbatt,,,51,from right half
+5,326773,volt,3665,10,29,on_battery+load
+5,327673,volt,3665,0,29,on_battery+load
+5,328573,volt,3662,5,29,on_battery+load
+5,329473,volt,3661,5,29,on_battery+load
+5,330374,volt,3657,5,28,on_battery+load
+5,331274,volt,3658,5,28,on_battery+load
+5,331744,host_down,,,,reason 0x24
+5,331744,rbatt,,,0,from slot 234 (not a half)
+5,332174,volt,3656,10,28,on_battery+load
+5,333074,volt,3651,10,27,on_battery+load
+5,333974,volt,3652,10,27,on_battery+load
+5,334875,volt,3652,5,27,on_battery+load
+5,335775,volt,3648,10,27,on_battery+load
+5,336675,volt,3646,10,27,on_battery+load
+5,337575,volt,3646,5,27,on_battery+load
+5,338475,volt,3644,10,26,on_battery+load
+5,339376,volt,3644,10,26,on_battery+load
+5,340276,volt,3642,10,26,on_battery+load
+5,341176,volt,3640,5,26,on_battery+load
+5,342076,volt,3638,5,26,on_battery+load
+5,342976,volt,3639,10,26,on_battery+load
+5,343877,volt,3634,10,25,on_battery+load
+5,344777,volt,3632,5,25,on_battery+load
+5,345677,volt,3631,10,25,on_battery+load
+5,346577,volt,3630,10,25,on_battery+load
+5,347478,volt,3627,5,24,on_battery+load
+5,348378,volt,3625,5,24,on_battery+load
+5,349278,volt,3625,5,24,on_battery+load
+5,350178,volt,3624,5,24,on_battery+load
+5,351078,volt,3621,5,23,on_battery+load
+5,351978,volt,3621,10,23,on_battery+load
+5,352879,volt,3619,10,23,on_battery+load
+5,353779,volt,3616,5,23,on_battery+load
+5,354679,volt,3615,10,23,on_battery+load
+5,355579,volt,3614,5,22,on_battery+load
+5,356479,volt,3613,5,22,on_battery+load
+5,357380,volt,3611,10,22,on_battery+load
+5,358280,volt,3608,5,22,on_battery+load
+5,359180,volt,3607,5,21,on_battery+load
+5,360080,volt,3606,10,21,on_battery+load
+5,360980,volt,3605,10,21,on_battery+load
+5,361881,volt,3601,5,21,on_battery+load
+5,362781,volt,3601,5,21,on_battery+load
+5,363681,volt,3600,10,21,on_battery+load
+5,364581,volt,3598,5,20,on_battery+load
+5,365481,volt,3596,10,20,on_battery+load
+5,366382,volt,3593,5,20,on_battery+load
+5,367282,volt,3593,5,20,on_battery+load
+5,368182,volt,3592,5,19,on_battery+load
+5,369082,volt,3591,5,19,on_battery+load
+5,369982,volt,3590,10,19,on_battery+load
+5,370883,volt,3589,5,19,on_battery+load
+5,371783,volt,3588,5,19,on_battery+load
+5,372683,volt,3586,10,19,on_battery+load
+5,373583,volt,3583,5,18,on_battery+load
+5,374483,volt,3581,5,18,on_battery+load
+5,375384,volt,3581,5,18,on_battery+load
+5,376284,volt,3580,10,18,on_battery+load
+5,377184,volt,3579,5,18,on_battery+load
+5,378084,volt,3576,5,17,on_battery+load
+5,378984,volt,3578,15,18,on_battery+load
+5,379885,volt,3576,10,17,on_battery+load
+5,380785,volt,3572,5,17,on_battery+load
+5,381685,volt,3569,5,16,on_battery+load
+5,382585,volt,3568,5,16,on_battery+load
+5,383485,volt,3568,5,16,on_battery+load
+5,384386,volt,3564,10,16,on_battery+load
+5,385286,volt,3566,5,16,on_battery+load
+5,386186,volt,3563,5,16,on_battery+load
+5,387086,volt,3563,5,16,on_battery+load
+5,387986,volt,3562,5,15,on_battery+load
+5,388886,volt,3563,10,16,on_battery+load
+5,389787,volt,3557,5,15,on_battery+load
+5,390687,volt,3557,5,15,on_battery+load
+5,391587,volt,3553,5,14,on_battery+load
+5,392487,volt,3553,5,14,on_battery+load
+5,393387,volt,3551,5,14,on_battery+load
+5,394288,volt,3548,5,14,on_battery+load
+5,395188,volt,3549,10,14,on_battery+load
+5,396088,volt,3545,10,13,on_battery+load
+5,396988,volt,3543,10,13,on_battery+load
+5,397888,volt,3541,5,13,on_battery+load
+5,398789,volt,3539,5,12,on_battery+load
+5,399689,volt,3539,10,12,on_battery+load
+5,400589,volt,3538,5,12,on_battery+load
+5,401489,volt,3534,5,12,on_battery+load
+5,402389,volt,3530,10,11,on_battery+load
+5,403290,volt,3530,5,11,on_battery+load
+5,404190,volt,3531,5,11,on_battery+load
+5,405090,volt,3529,5,11,on_battery+load
+5,405990,volt,3527,5,11,on_battery+load
+5,406890,volt,3523,10,10,on_battery+load
+5,407791,volt,3521,5,10,on_battery+load
+5,408691,volt,3520,0,10,on_battery+load
+5,409591,volt,3518,5,10,on_battery+load
+5,410491,volt,3517,5,9,on_battery+load
+5,411391,volt,3515,10,9,on_battery+load
+5,412292,volt,3513,5,9,on_battery+load
+5,413192,volt,3512,15,9,on_battery+load
+5,414092,volt,3507,5,8,on_battery+load
+5,414992,volt,3508,5,8,on_battery+load
+5,415892,volt,3503,5,8,on_battery+load
+5,416793,volt,3502,5,7,on_battery+load
+5,417693,volt,3501,10,7,on_battery+load
+5,418593,volt,3498,5,7,on_battery+load
+5,419195,rbatt,,,32,from right half
+5,419196,host_up,,,,
+5,419255,rbatt,,,33,from right half
+5,419297,rbatt,,,32,from right half
+5,419493,volt,3495,10,7,on_battery+load
+5,419653,rbatt,,,33,from right half
+5,419773,rbatt,,,32,from right half
+5,420393,volt,3493,5,6,on_battery+load
+5,421294,volt,3492,5,6,on_battery+load
+5,422192,rbatt,,,31,from right half
+5,422194,volt,3490,10,6,on_battery+load
+5,422244,rbatt,,,32,from right half
+5,422304,rbatt,,,31,from right half
+5,422522,rbatt,,,32,from right half
+5,422749,rbatt,,,31,from right half
+5,422809,rbatt,,,32,from right half
+5,423094,volt,3489,10,6,on_battery+load
+5,423994,volt,3487,5,5,on_battery+load
+5,424895,volt,3485,10,5,on_battery+load
+5,425795,volt,3484,10,5,on_battery+load
+5,426695,volt,3483,5,5,on_battery+load
+5,427595,volt,3482,5,5,on_battery+load
+5,428495,volt,3480,10,5,on_battery+load
+5,429396,volt,3479,5,4,on_battery+load
+5,430296,volt,3481,5,5,on_battery+load
+5,431196,volt,3480,10,5,on_battery+load
+5,432096,volt,3476,5,4,on_battery+load
+5,432996,volt,3476,10,4,on_battery+load
+5,433896,volt,3472,10,3,on_battery+load
+5,434797,volt,3473,5,4,on_battery+load
+5,434832,rbatt,,,29,from right half
+5,435697,volt,3470,10,3,on_battery+load
+5,436597,volt,3471,10,3,on_battery+load
+5,437497,volt,3470,5,3,on_battery+load
+5,438397,volt,3467,5,3,on_battery+load
+7,0,usb,,,,connected
+7,1,host_up,,,,
+7,2,link_up,,,,
+7,2,rbatt,,,15,from right half
+7,3,volt,4748,5,100,on_usb+load
+7,5,volt,4747,10,100,on_usb+load
+7,55,rbatt,,,16,from right half
+7,94,usb,,,,connected
+7,94,usb,,,,unplugged
+7,97,volt,3193,5,0,on_battery+load
+7,210,host_up,,,,
+7,211,host_up,,,,
+7,321,rbatt,,,15,from right half
+7,459,rbatt,,,16,from right half
+7,611,usb,,,,powered
+7,611,usb,,,,connected
+7,611,usb,,,,powered
+7,611,usb,,,,powered
+7,611,usb,,,,connected
+7,615,volt,4666,10,100,on_usb+load
+# end. Type a command and press Enter: d = print again, s = read voltage now,
